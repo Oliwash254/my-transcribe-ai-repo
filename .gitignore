@@ -1,21 +1,9 @@
-# Python virtual environments
 venv/
 .venv/
-env/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-
-# Local database files
-*.db
-*.sqlite3
-
-# Dynamic local storage containing raw audio uploads and generated ffmpeg binaries
 local_storage/
 ffmpeg_bin/
 ffmpeg.exe
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.db
+*.sqlite3
